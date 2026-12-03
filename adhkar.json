@@ -1,0 +1,1634 @@
+{
+"v": 1,
+"note": "من حصن المسلم – الصحيح والحسن فقط – بحاجة لمراجعة قبل النشر",
+"items": [
+{
+"cat": "morning_evening",
+"when": "both",
+"quran": "2:255",
+"pre": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+"count": 1,
+"src": [
+"رواه النسائي في الكبرى والحاكم، وصححه الألباني (صحيح الترغيب ٦٦٢)",
+"an-Nasāʾī (al-Kubrā), al-Ḥākim – ṣaḥīḥ (al-Albānī)"
+],
+"grade": "sahih",
+"fadl": [
+"من قالها حين يصبح أُجير من الجن حتى يمسي، ومن قالها حين يمسي أُجير منهم حتى يصبح",
+"Wer ihn am Morgen spricht, ist bis zum Abend vor den Dschinn geschützt, und wer ihn am Abend spricht, bis zum Morgen.",
+"Whoever recites it in the morning is protected from the jinn until evening, and whoever recites it in the evening until morning."
+],
+"tr": [
+"Ayat al-Kursī (Sure al-Baqara 2:255)",
+"Ayat al-Kursi (Surah al-Baqarah 2:255)"
+],
+"id": 1
+},
+{
+"cat": "morning_evening",
+"when": "both",
+"quran": "112:1-4",
+"count": 3,
+"src": [
+"رواه أبو داود (٥٠٨٢) والترمذي (٣٥٧٥)، وحسّنه الألباني",
+"Abū Dāwūd 5082, at-Tirmidhī 3575 – ḥasan"
+],
+"grade": "hasan",
+"fadl": [
+"تكفيك من كل شيء",
+"Sie genügen dir gegen alles.",
+"They will suffice you against everything."
+],
+"tr": [
+"Sure al-Ichlāṣ",
+"Surah al-Ikhlas"
+],
+"id": 2
+},
+{
+"cat": "morning_evening",
+"when": "both",
+"quran": "113:1-5",
+"count": 3,
+"src": [
+"رواه أبو داود (٥٠٨٢) والترمذي (٣٥٧٥)، وحسّنه الألباني",
+"Abū Dāwūd 5082, at-Tirmidhī 3575 – ḥasan"
+],
+"grade": "hasan",
+"fadl": [
+"تكفيك من كل شيء",
+"Sie genügen dir gegen alles.",
+"They will suffice you against everything."
+],
+"tr": [
+"Sure al-Falaq",
+"Surah al-Falaq"
+],
+"id": 3
+},
+{
+"cat": "morning_evening",
+"when": "both",
+"quran": "114:1-6",
+"count": 3,
+"src": [
+"رواه أبو داود (٥٠٨٢) والترمذي (٣٥٧٥)، وحسّنه الألباني",
+"Abū Dāwūd 5082, at-Tirmidhī 3575 – ḥasan"
+],
+"grade": "hasan",
+"fadl": [
+"تكفيك من كل شيء",
+"Sie genügen dir gegen alles.",
+"They will suffice you against everything."
+],
+"tr": [
+"Sure an-Nās",
+"Surah an-Nas"
+],
+"id": 4
+},
+{
+"cat": "morning_evening",
+"when": "both",
+"count": 1,
+"grade": "sahih",
+"ar": "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذَا الْيَوْمِ وَخَيْرَ مَا بَعْدَهُ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذَا الْيَوْمِ وَشَرِّ مَا بَعْدَهُ، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ",
+"ar_eve": "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذِهِ اللَّيْلَةِ وَخَيْرَ مَا بَعْدَهَا، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذِهِ اللَّيْلَةِ وَشَرِّ مَا بَعْدَهَا، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ",
+"src": [
+"رواه مسلم (٢٧٢٣)",
+"Muslim 2723"
+],
+"tr": [
+"Wir sind in den Morgen (Abend) eingetreten, und die Herrschaft gehört Allah. Alles Lob gebührt Allah. Es gibt keinen Gott außer Allah allein, ohne Teilhaber; Ihm gehört die Herrschaft und das Lob, und Er hat Macht über alle Dinge. Mein Herr, ich bitte Dich um das Gute dieses Tages (dieser Nacht) und dessen, was danach kommt, und suche Zuflucht bei Dir vor dem Übel dieses Tages (dieser Nacht) und dessen, was danach kommt. Mein Herr, ich suche Zuflucht bei Dir vor Trägheit und den Übeln des Alters, vor einer Strafe im Feuer und einer Strafe im Grab.",
+"We have entered the morning (evening) and the dominion belongs to Allah. All praise is for Allah. There is no god but Allah alone, without partner; His is the dominion and the praise, and He is capable of all things. My Lord, I ask You for the good of this day (night) and what follows it, and I seek refuge in You from the evil of this day (night) and what follows it. My Lord, I seek refuge in You from laziness and the hardships of old age, and from punishment in the Fire and punishment in the grave."
+],
+"id": 5
+},
+{
+"cat": "morning_evening",
+"when": "both",
+"count": 1,
+"grade": "sahih",
+"ar": "اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ",
+"ar_eve": "اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ الْمَصِيرُ",
+"src": [
+"رواه الترمذي (٣٣٩١) وأبو داود (٥٠٦٨)، وصححه الألباني",
+"at-Tirmidhī 3391, Abū Dāwūd 5068 – ṣaḥīḥ"
+],
+"tr": [
+"O Allah, durch Dich erreichen wir den Morgen und den Abend, durch Dich leben wir und sterben wir, und zu Dir ist die Auferstehung (am Abend: die Heimkehr).",
+"O Allah, by You we enter the morning and the evening, by You we live and die, and to You is the resurrection (in the evening: the final return)."
+],
+"id": 6
+},
+{
+"cat": "morning_evening",
+"when": "both",
+"count": 1,
+"grade": "sahih",
+"ar": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي، فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+"src": [
+"رواه البخاري (٦٣٠٦)",
+"al-Buchārī 6306"
+],
+"fadl": [
+"سيّد الاستغفار: من قاله موقناً به حين يمسي فمات من ليلته دخل الجنة، وكذلك إذا أصبح",
+"Der Meister der Vergebungsbitten: Wer es mit Gewissheit am Abend spricht und in dieser Nacht stirbt, kommt ins Paradies – ebenso am Morgen.",
+"The master of seeking forgiveness: whoever says it with certainty in the evening and dies that night enters Paradise – and likewise in the morning."
+],
+"tr": [
+"O Allah, Du bist mein Herr, es gibt keinen Gott außer Dir. Du hast mich erschaffen und ich bin Dein Diener. Ich halte an Deinem Bund und Versprechen fest, so gut ich kann. Ich suche Zuflucht bei Dir vor dem Übel dessen, was ich getan habe. Ich bekenne Deine Gnade mir gegenüber und bekenne meine Sünde; so vergib mir, denn niemand vergibt die Sünden außer Dir.",
+"O Allah, You are my Lord, there is no god but You. You created me and I am Your servant. I keep Your covenant and promise as much as I can. I seek refuge in You from the evil of what I have done. I acknowledge Your favour upon me and I acknowledge my sin, so forgive me, for none forgives sins except You."
+],
+"id": 7
+},
+{
+"cat": "morning_evening",
+"when": "both",
+"count": 1,
+"grade": "sahih",
+"ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَايَ وَأَهْلِي وَمَالِي، اللَّهُمَّ اسْتُرْ عَوْرَاتِي، وَآمِنْ رَوْعَاتِي، اللَّهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَيَّ، وَمِنْ خَلْفِي، وَعَنْ يَمِينِي، وَعَنْ شِمَالِي، وَمِنْ فَوْقِي، وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي",
+"src": [
+"رواه أبو داود (٥٠٧٤) وابن ماجه (٣٨٧١)، وصححه الألباني",
+"Abū Dāwūd 5074, Ibn Māǧa 3871 – ṣaḥīḥ"
+],
+"tr": [
+"O Allah, ich bitte Dich um Vergebung und Wohlergehen im Diesseits und Jenseits; um Vergebung und Wohlergehen in meiner Religion, meinem weltlichen Leben, meiner Familie und meinem Besitz. O Allah, bedecke meine Schwächen und beruhige meine Ängste. O Allah, beschütze mich von vorne, von hinten, von rechts, von links und von oben, und ich suche Zuflucht bei Deiner Größe davor, von unten überwältigt zu werden.",
+"O Allah, I ask You for pardon and well-being in this world and the Hereafter; for pardon and well-being in my religion, my worldly affairs, my family and my wealth. O Allah, conceal my faults and calm my fears. O Allah, protect me from before me, behind me, my right, my left and above me, and I seek refuge in Your greatness from being seized from beneath me."
+],
+"id": 8
+},
+{
+"cat": "morning_evening",
+"when": "both",
+"count": 1,
+"grade": "sahih",
+"ar": "اللَّهُمَّ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ، فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ، رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي، وَمِنْ شَرِّ الشَّيْطَانِ وَشِرْكِهِ، وَأَنْ أَقْتَرِفَ عَلَى نَفْسِي سُوءًا، أَوْ أَجُرَّهُ إِلَى مُسْلِمٍ",
+"src": [
+"رواه الترمذي (٣٣٩٢) وأبو داود (٥٠٦٧)، وصححه الألباني",
+"at-Tirmidhī 3392, Abū Dāwūd 5067 – ṣaḥīḥ"
+],
+"tr": [
+"O Allah, Kenner des Verborgenen und des Offenbaren, Schöpfer der Himmel und der Erde, Herr und Besitzer aller Dinge: Ich bezeuge, dass es keinen Gott gibt außer Dir. Ich suche Zuflucht bei Dir vor dem Übel meiner Seele, vor dem Übel des Satans und seiner Verleitung zum Götzendienst, und davor, mir selbst Böses anzutun oder es einem Muslim zuzufügen.",
+"O Allah, Knower of the unseen and the seen, Creator of the heavens and the earth, Lord and Sovereign of all things: I bear witness that there is no god but You. I seek refuge in You from the evil of my soul, from the evil of Satan and his call to shirk, and from bringing harm upon myself or upon a Muslim."
+],
+"id": 9
+},
+{
+"cat": "morning_evening",
+"when": "both",
+"count": 3,
+"grade": "sahih",
+"ar": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ، وَهُوَ السَّمِيعُ الْعَلِيمُ",
+"src": [
+"رواه أبو داود (٥٠٨٨) والترمذي (٣٣٨٨)، وصححه الألباني",
+"Abū Dāwūd 5088, at-Tirmidhī 3388 – ṣaḥīḥ"
+],
+"fadl": [
+"من قالها ثلاثاً لم يضرّه شيء",
+"Wer es dreimal sagt, dem schadet nichts.",
+"Whoever says it three times, nothing will harm him."
+],
+"tr": [
+"Im Namen Allahs, mit dessen Namen nichts auf der Erde und im Himmel Schaden zufügen kann, und Er ist der Allhörende, der Allwissende.",
+"In the name of Allah, with whose name nothing on earth or in heaven can cause harm, and He is the All-Hearing, the All-Knowing."
+],
+"id": 10
+},
+{
+"cat": "morning_evening",
+"when": "both",
+"count": 3,
+"grade": "hasan",
+"ar": "اللَّهُمَّ عَافِنِي فِي بَدَنِي، اللَّهُمَّ عَافِنِي فِي سَمْعِي، اللَّهُمَّ عَافِنِي فِي بَصَرِي، لَا إِلَهَ إِلَّا أَنْتَ. اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكُفْرِ وَالْفَقْرِ، وَأَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، لَا إِلَهَ إِلَّا أَنْتَ",
+"src": [
+"رواه أبو داود (٥٠٩٠)، وحسّن إسناده الألباني",
+"Abū Dāwūd 5090 – ḥasan"
+],
+"tr": [
+"O Allah, schenke mir Wohlbefinden in meinem Körper, in meinem Gehör und in meinem Sehen; es gibt keinen Gott außer Dir. O Allah, ich suche Zuflucht bei Dir vor Unglauben und Armut und vor der Strafe des Grabes; es gibt keinen Gott außer Dir.",
+"O Allah, grant me well-being in my body, my hearing and my sight; there is no god but You. O Allah, I seek refuge in You from disbelief and poverty, and from the punishment of the grave; there is no god but You."
+],
+"id": 11
+},
+{
+"cat": "morning_evening",
+"when": "both",
+"count": 1,
+"grade": "hasan",
+"ar": "يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ، أَصْلِحْ لِي شَأْنِي كُلَّهُ، وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ",
+"src": [
+"رواه النسائي في الكبرى والحاكم، وحسّنه الألباني (صحيح الترغيب ٦٦١)",
+"an-Nasāʾī (al-Kubrā), al-Ḥākim – ḥasan (al-Albānī)"
+],
+"tr": [
+"O Lebendiger, o Beständiger, bei Deiner Barmherzigkeit suche ich Hilfe: Bringe alle meine Angelegenheiten in Ordnung und überlasse mich nicht einen Augenblick mir selbst.",
+"O Ever-Living, O Sustainer, by Your mercy I seek help: set right all my affairs and do not leave me to myself for the blink of an eye."
+],
+"id": 12
+},
+{
+"cat": "morning_evening",
+"when": "both",
+"count": 1,
+"grade": "sahih",
+"ar": "أَصْبَحْنَا عَلَى فِطْرَةِ الْإِسْلَامِ، وَعَلَى كَلِمَةِ الْإِخْلَاصِ، وَعَلَى دِينِ نَبِيِّنَا مُحَمَّدٍ ﷺ، وَعَلَى مِلَّةِ أَبِينَا إِبْرَاهِيمَ، حَنِيفًا مُسْلِمًا، وَمَا كَانَ مِنَ الْمُشْرِكِينَ",
+"ar_eve": "أَمْسَيْنَا عَلَى فِطْرَةِ الْإِسْلَامِ، وَعَلَى كَلِمَةِ الْإِخْلَاصِ، وَعَلَى دِينِ نَبِيِّنَا مُحَمَّدٍ ﷺ، وَعَلَى مِلَّةِ أَبِينَا إِبْرَاهِيمَ، حَنِيفًا مُسْلِمًا، وَمَا كَانَ مِنَ الْمُشْرِكِينَ",
+"src": [
+"رواه أحمد، وصححه الألباني (صحيح الجامع)",
+"Aḥmad – ṣaḥīḥ (al-Albānī)"
+],
+"tr": [
+"Wir sind in den Morgen (Abend) eingetreten auf der natürlichen Veranlagung des Islam, auf dem Wort der Aufrichtigkeit, auf der Religion unseres Propheten Muhammad ﷺ und auf dem Glaubensweg unseres Vaters Ibrahim, der aufrichtig ergeben war und nicht zu den Götzendienern gehörte.",
+"We have entered the morning (evening) upon the natural way of Islam, upon the word of sincerity, upon the religion of our Prophet Muhammad ﷺ, and upon the creed of our father Ibrahim, upright and submitting, and he was not of the polytheists."
+],
+"id": 13
+},
+{
+"cat": "morning_evening",
+"when": "both",
+"count": 100,
+"grade": "sahih",
+"ar": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+"src": [
+"رواه مسلم (٢٦٩٢)",
+"Muslim 2692"
+],
+"fadl": [
+"لم يأتِ أحد يوم القيامة بأفضل مما جاء به إلا أحد قال مثل ما قال أو زاد عليه",
+"Niemand bringt am Tag der Auferstehung etwas Besseres, außer wer dasselbe oder mehr gesagt hat.",
+"No one will bring anything better on the Day of Resurrection except someone who said the same or more."
+],
+"tr": [
+"Gepriesen sei Allah und Ihm gebührt das Lob.",
+"Glory be to Allah and praise be to Him."
+],
+"id": 14
+},
+{
+"cat": "morning_evening",
+"when": "both",
+"count": 10,
+"grade": "sahih",
+"ar": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+"src": [
+"رواه النسائي في عمل اليوم والليلة، وصححه الألباني (صحيح الترغيب)",
+"an-Nasāʾī (ʿAmal al-Yawm wa-l-Layla) – ṣaḥīḥ (al-Albānī)"
+],
+"tr": [
+"Es gibt keinen Gott außer Allah allein, ohne Teilhaber. Ihm gehört die Herrschaft und das Lob, und Er hat Macht über alle Dinge.",
+"There is no god but Allah alone, without partner. His is the dominion and His is the praise, and He is capable of all things."
+],
+"id": 15
+},
+{
+"cat": "morning_evening",
+"when": "morning",
+"count": 3,
+"grade": "sahih",
+"ar": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، عَدَدَ خَلْقِهِ، وَرِضَا نَفْسِهِ، وَزِنَةَ عَرْشِهِ، وَمِدَادَ كَلِمَاتِهِ",
+"src": [
+"رواه مسلم (٢٧٢٦)",
+"Muslim 2726"
+],
+"tr": [
+"Gepriesen sei Allah und Ihm gebührt das Lob – so oft wie die Zahl Seiner Geschöpfe, so sehr es Ihm gefällt, so schwer wie Sein Thron und so viel wie die Tinte Seiner Worte.",
+"Glory and praise be to Allah – as many as His creation, as much as pleases Him, as heavy as His Throne, and as much as the ink of His words."
+],
+"id": 16
+},
+{
+"cat": "morning_evening",
+"when": "morning",
+"count": 1,
+"grade": "sahih",
+"ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلًا مُتَقَبَّلًا",
+"src": [
+"رواه ابن ماجه (٩٢٥)، وصححه الألباني",
+"Ibn Māǧa 925 – ṣaḥīḥ"
+],
+"tr": [
+"O Allah, ich bitte Dich um nützliches Wissen, gute Versorgung und angenommene Taten.",
+"O Allah, I ask You for beneficial knowledge, good provision and accepted deeds."
+],
+"id": 17
+},
+{
+"cat": "morning_evening",
+"when": "both",
+"count": 100,
+"grade": "sahih",
+"ar": "أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ",
+"src": [
+"رواه مسلم (٢٧٠٢) والبخاري (٦٣٠٧) – مئة مرة في اليوم",
+"Muslim 2702, al-Buchārī 6307 – hundertmal am Tag"
+],
+"tr": [
+"Ich bitte Allah um Vergebung und kehre reumütig zu Ihm zurück.",
+"I seek Allah’s forgiveness and repent to Him."
+],
+"id": 18
+},
+{
+"cat": "morning_evening",
+"when": "evening",
+"count": 3,
+"grade": "sahih",
+"ar": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+"src": [
+"رواه مسلم (٢٧٠٩)، وعدد الثلاث عند أحمد والترمذي وصححه الألباني",
+"Muslim 2709; dreimal bei Aḥmad und at-Tirmidhī – ṣaḥīḥ"
+],
+"fadl": [
+"لم يضرّه شيء حتى يصبح",
+"Nichts schadet ihm bis zum Morgen.",
+"Nothing will harm him until morning."
+],
+"tr": [
+"Ich suche Zuflucht bei den vollkommenen Worten Allahs vor dem Übel dessen, was Er erschaffen hat.",
+"I seek refuge in the perfect words of Allah from the evil of what He has created."
+],
+"id": 19
+},
+{
+"cat": "morning_evening",
+"when": "evening",
+"quran": "2:285-286",
+"count": 1,
+"grade": "sahih",
+"src": [
+"رواه البخاري (٥٠٠٩) ومسلم (٨٠٧)",
+"al-Buchārī 5009, Muslim 807"
+],
+"fadl": [
+"من قرأ بالآيتين من آخر سورة البقرة في ليلة كفتاه",
+"Wer die letzten zwei Verse der Sure al-Baqara in der Nacht liest, dem genügen sie.",
+"Whoever recites the last two verses of al-Baqarah at night, they will suffice him."
+],
+"tr": [
+"Die letzten zwei Verse der Sure al-Baqara (2:285–286)",
+"The last two verses of al-Baqarah (2:285–286)"
+],
+"id": 20
+},
+{
+"cat": "after_prayer",
+"count": 1,
+"grade": "sahih",
+"ar": "أَسْتَغْفِرُ اللَّهَ، أَسْتَغْفِرُ اللَّهَ، أَسْتَغْفِرُ اللَّهَ. اللَّهُمَّ أَنْتَ السَّلَامُ، وَمِنْكَ السَّلَامُ، تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ",
+"src": [
+"رواه مسلم (٥٩١)",
+"Muslim 591"
+],
+"tr": [
+"Ich bitte Allah um Vergebung (dreimal). O Allah, Du bist der Frieden und von Dir kommt der Frieden; gesegnet bist Du, o Besitzer der Majestät und Ehre.",
+"I seek Allah’s forgiveness (three times). O Allah, You are Peace and from You is peace; blessed are You, O Owner of majesty and honour."
+],
+"id": 21
+},
+{
+"cat": "after_prayer",
+"count": 1,
+"grade": "sahih",
+"ar": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ، وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ",
+"src": [
+"رواه البخاري (٨٤٤) ومسلم (٥٩٣)",
+"al-Buchārī 844, Muslim 593"
+],
+"tr": [
+"Es gibt keinen Gott außer Allah allein, ohne Teilhaber; Ihm gehört die Herrschaft und das Lob, und Er hat Macht über alle Dinge. O Allah, niemand kann verhindern, was Du gibst, und niemand kann geben, was Du verwehrst, und dem Reichen nützt sein Reichtum nichts vor Dir.",
+"There is no god but Allah alone, without partner; His is the dominion and the praise, and He is capable of all things. O Allah, none can withhold what You give, none can give what You withhold, and the wealth of the wealthy cannot avail him against You."
+],
+"id": 22
+},
+{
+"cat": "after_prayer",
+"count": 1,
+"grade": "sahih",
+"ar": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ، لَا إِلَهَ إِلَّا اللَّهُ، وَلَا نَعْبُدُ إِلَّا إِيَّاهُ، لَهُ النِّعْمَةُ وَلَهُ الْفَضْلُ وَلَهُ الثَّنَاءُ الْحَسَنُ، لَا إِلَهَ إِلَّا اللَّهُ مُخْلِصِينَ لَهُ الدِّينَ وَلَوْ كَرِهَ الْكَافِرُونَ",
+"src": [
+"رواه مسلم (٥٩٤)",
+"Muslim 594"
+],
+"tr": [
+"Es gibt keinen Gott außer Allah allein … Es gibt keine Macht und Kraft außer bei Allah. Es gibt keinen Gott außer Allah und wir dienen nur Ihm. Ihm gehören die Gnade, die Huld und das schöne Lob. Es gibt keinen Gott außer Allah; Ihm sind wir in der Religion aufrichtig, auch wenn es den Ungläubigen zuwider ist.",
+"There is no god but Allah alone … There is no might nor power except with Allah. There is no god but Allah and we worship none but Him. His is the grace, the bounty and the excellent praise. There is no god but Allah; we are sincere to Him in religion, even if the disbelievers dislike it."
+],
+"id": 23
+},
+{
+"cat": "after_prayer",
+"count": 33,
+"grade": "sahih",
+"ar": "سُبْحَانَ اللَّهِ",
+"src": [
+"رواه مسلم (٥٩٧)",
+"Muslim 597"
+],
+"fadl": [
+"من سبّح دبر كل صلاة ٣٣ وحمد ٣٣ وكبّر ٣٣ وختم المئة بالتهليل غُفرت خطاياه وإن كانت مثل زبد البحر",
+"Wer nach jedem Gebet 33-mal lobpreist, dankt und Allah groß nennt und die Hundert mit dem Tahlīl vollendet, dem werden seine Sünden vergeben, selbst wenn sie wie der Schaum des Meeres wären.",
+"Whoever glorifies, praises and magnifies Allah 33 times each after every prayer and completes the hundred with the tahlil, his sins are forgiven even if they were like the foam of the sea."
+],
+"tr": [
+"Gepriesen sei Allah.",
+"Glory be to Allah."
+],
+"id": 24
+},
+{
+"cat": "after_prayer",
+"count": 33,
+"grade": "sahih",
+"ar": "الْحَمْدُ لِلَّهِ",
+"src": [
+"رواه مسلم (٥٩٧)",
+"Muslim 597"
+],
+"tr": [
+"Alles Lob gebührt Allah.",
+"All praise is for Allah."
+],
+"id": 25
+},
+{
+"cat": "after_prayer",
+"count": 33,
+"grade": "sahih",
+"ar": "اللَّهُ أَكْبَرُ",
+"src": [
+"رواه مسلم (٥٩٧)",
+"Muslim 597"
+],
+"tr": [
+"Allah ist der Größte.",
+"Allah is the Greatest."
+],
+"id": 26
+},
+{
+"cat": "after_prayer",
+"count": 1,
+"grade": "sahih",
+"ar": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+"src": [
+"رواه مسلم (٥٩٧) – تمام المئة",
+"Muslim 597 – zur Vollendung der Hundert"
+],
+"tr": [
+"Es gibt keinen Gott außer Allah allein, ohne Teilhaber. Ihm gehört die Herrschaft und das Lob, und Er hat Macht über alle Dinge.",
+"There is no god but Allah alone, without partner. His is the dominion and the praise, and He is capable of all things."
+],
+"id": 27
+},
+{
+"cat": "after_prayer",
+"quran": "2:255",
+"count": 1,
+"grade": "sahih",
+"src": [
+"رواه النسائي في الكبرى (٩٩٢٨)، وصححه الألباني (صحيح الجامع ٦٤٦٤)",
+"an-Nasāʾī (al-Kubrā 9928) – ṣaḥīḥ"
+],
+"fadl": [
+"من قرأها دبر كل صلاة لم يمنعه من دخول الجنة إلا أن يموت",
+"Wer ihn nach jedem Pflichtgebet liest, den hindert nichts am Eintritt ins Paradies außer dem Tod.",
+"Whoever recites it after every prayer, nothing prevents him from entering Paradise except death."
+],
+"tr": [
+"Ayat al-Kursī (2:255)",
+"Ayat al-Kursi (2:255)"
+],
+"id": 28
+},
+{
+"cat": "after_prayer",
+"quran": "112:1-4",
+"count": 1,
+"grade": "sahih",
+"src": [
+"رواه أبو داود (١٥٢٣) والترمذي (٢٩٠٣)، وصححه الألباني",
+"Abū Dāwūd 1523, at-Tirmidhī 2903 – ṣaḥīḥ"
+],
+"tr": [
+"Sure al-Ichlāṣ",
+"Surah al-Ikhlas"
+],
+"id": 29
+},
+{
+"cat": "after_prayer",
+"quran": "113:1-5",
+"count": 1,
+"grade": "sahih",
+"src": [
+"رواه أبو داود (١٥٢٣) والترمذي (٢٩٠٣)، وصححه الألباني",
+"Abū Dāwūd 1523, at-Tirmidhī 2903 – ṣaḥīḥ"
+],
+"tr": [
+"Sure al-Falaq",
+"Surah al-Falaq"
+],
+"id": 30
+},
+{
+"cat": "after_prayer",
+"quran": "114:1-6",
+"count": 1,
+"grade": "sahih",
+"src": [
+"رواه أبو داود (١٥٢٣) والترمذي (٢٩٠٣)، وصححه الألباني",
+"Abū Dāwūd 1523, at-Tirmidhī 2903 – ṣaḥīḥ"
+],
+"tr": [
+"Sure an-Nās",
+"Surah an-Nas"
+],
+"id": 31
+},
+{
+"cat": "after_prayer",
+"count": 10,
+"grade": "hasan",
+"ar": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، يُحْيِي وَيُمِيتُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+"src": [
+"بعد الفجر والمغرب – رواه الترمذي (٣٤٧٤)، وحسّنه الألباني لغيره",
+"Nach Fadschr und Maghrib – at-Tirmidhī 3474 – ḥasan li-ghayrihi"
+],
+"tr": [
+"(Nach dem Fadschr- und Maghrib-Gebet) Es gibt keinen Gott außer Allah allein, ohne Teilhaber; Ihm gehört die Herrschaft und das Lob, Er macht lebendig und lässt sterben, und Er hat Macht über alle Dinge.",
+"(After Fajr and Maghrib) There is no god but Allah alone, without partner; His is the dominion and the praise, He gives life and causes death, and He is capable of all things."
+],
+"id": 32
+},
+{
+"cat": "after_prayer",
+"count": 1,
+"grade": "sahih",
+"ar": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ، وَشُكْرِكَ، وَحُسْنِ عِبَادَتِكَ",
+"src": [
+"رواه أبو داود (١٥٢٢)، وصححه الألباني",
+"Abū Dāwūd 1522 – ṣaḥīḥ"
+],
+"tr": [
+"O Allah, hilf mir, Deiner zu gedenken, Dir zu danken und Dir auf schöne Weise zu dienen.",
+"O Allah, help me to remember You, to thank You, and to worship You well."
+],
+"id": 33
+},
+{
+"cat": "sleep",
+"quran": "112:1-4|113:1-5|114:1-6",
+"count": 3,
+"grade": "sahih",
+"src": [
+"رواه البخاري (٥٠١٧)",
+"al-Buchārī 5017"
+],
+"fadl": [
+"يجمع كفّيه وينفث فيهما ويقرأ المعوذات، ثم يمسح بهما ما استطاع من جسده، يبدأ برأسه ووجهه، ثلاث مرات",
+"Die Handflächen zusammenlegen, hineinhauchen, die drei Suren lesen und damit über den Körper streichen – beginnend mit Kopf und Gesicht, dreimal.",
+"Join the palms, blow into them, recite the three surahs, then wipe over as much of the body as possible, starting with the head and face – three times."
+],
+"tr": [
+"Al-Ichlāṣ, al-Falaq und an-Nās",
+"Al-Ikhlas, al-Falaq and an-Nas"
+],
+"id": 34
+},
+{
+"cat": "sleep",
+"quran": "2:255",
+"count": 1,
+"grade": "sahih",
+"src": [
+"رواه البخاري (٢٣١١)",
+"al-Buchārī 2311"
+],
+"fadl": [
+"لا يزال عليك من الله حافظ، ولا يقربك شيطان حتى تصبح",
+"Ein Beschützer von Allah bleibt bei dir und kein Satan nähert sich dir bis zum Morgen.",
+"A guardian from Allah stays with you and no devil comes near you until morning."
+],
+"tr": [
+"Ayat al-Kursī (2:255)",
+"Ayat al-Kursi (2:255)"
+],
+"id": 35
+},
+{
+"cat": "sleep",
+"quran": "2:285-286",
+"count": 1,
+"grade": "sahih",
+"src": [
+"رواه البخاري (٥٠٠٩) ومسلم (٨٠٧)",
+"al-Buchārī 5009, Muslim 807"
+],
+"fadl": [
+"من قرأهما في ليلة كفتاه",
+"Wer sie in der Nacht liest, dem genügen sie.",
+"Whoever recites them at night, they will suffice him."
+],
+"tr": [
+"Die letzten zwei Verse der Sure al-Baqara",
+"The last two verses of al-Baqarah"
+],
+"id": 36
+},
+{
+"cat": "sleep",
+"count": 1,
+"grade": "sahih",
+"ar": "بِاسْمِكَ رَبِّي وَضَعْتُ جَنْبِي، وَبِكَ أَرْفَعُهُ، فَإِنْ أَمْسَكْتَ نَفْسِي فَارْحَمْهَا، وَإِنْ أَرْسَلْتَهَا فَاحْفَظْهَا بِمَا تَحْفَظُ بِهِ عِبَادَكَ الصَّالِحِينَ",
+"src": [
+"رواه البخاري (٦٣٢٠) ومسلم (٢٧١٤)",
+"al-Buchārī 6320, Muslim 2714"
+],
+"tr": [
+"In Deinem Namen, mein Herr, lege ich mich nieder und durch Dich erhebe ich mich. Wenn Du meine Seele zurückhältst, so erbarme Dich ihrer, und wenn Du sie freigibst, so beschütze sie, wie Du Deine rechtschaffenen Diener beschützt.",
+"In Your name, my Lord, I lie down and by You I rise. If You take my soul, have mercy on it, and if You release it, protect it as You protect Your righteous servants."
+],
+"id": 37
+},
+{
+"cat": "sleep",
+"count": 3,
+"grade": "sahih",
+"ar": "اللَّهُمَّ قِنِي عَذَابَكَ يَوْمَ تَبْعَثُ عِبَادَكَ",
+"src": [
+"رواه أبو داود (٥٠٤٥)، وصححه الألباني",
+"Abū Dāwūd 5045 – ṣaḥīḥ"
+],
+"tr": [
+"O Allah, bewahre mich vor Deiner Strafe an dem Tag, an dem Du Deine Diener auferweckst.",
+"O Allah, protect me from Your punishment on the Day You resurrect Your servants."
+],
+"id": 38
+},
+{
+"cat": "sleep",
+"count": 1,
+"grade": "sahih",
+"ar": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+"src": [
+"رواه البخاري (٦٣٢٤)",
+"al-Buchārī 6324"
+],
+"tr": [
+"In Deinem Namen, o Allah, sterbe ich und lebe ich.",
+"In Your name, O Allah, I die and I live."
+],
+"id": 39
+},
+{
+"cat": "sleep",
+"count": 33,
+"grade": "sahih",
+"ar": "سُبْحَانَ اللَّهِ",
+"src": [
+"رواه البخاري (٣٧٠٥) ومسلم (٢٧٢٧)",
+"al-Buchārī 3705, Muslim 2727"
+],
+"tr": [
+"Gepriesen sei Allah.",
+"Glory be to Allah."
+],
+"id": 40
+},
+{
+"cat": "sleep",
+"count": 33,
+"grade": "sahih",
+"ar": "الْحَمْدُ لِلَّهِ",
+"src": [
+"رواه البخاري (٣٧٠٥) ومسلم (٢٧٢٧)",
+"al-Buchārī 3705, Muslim 2727"
+],
+"tr": [
+"Alles Lob gebührt Allah.",
+"All praise is for Allah."
+],
+"id": 41
+},
+{
+"cat": "sleep",
+"count": 34,
+"grade": "sahih",
+"ar": "اللَّهُ أَكْبَرُ",
+"src": [
+"رواه البخاري (٣٧٠٥) ومسلم (٢٧٢٧)",
+"al-Buchārī 3705, Muslim 2727"
+],
+"fadl": [
+"هو خير لكما من خادم",
+"Das ist besser für euch als ein Diener.",
+"It is better for you than a servant."
+],
+"tr": [
+"Allah ist der Größte.",
+"Allah is the Greatest."
+],
+"id": 42
+},
+{
+"cat": "sleep",
+"count": 1,
+"grade": "sahih",
+"ar": "اللَّهُمَّ أَسْلَمْتُ نَفْسِي إِلَيْكَ، وَفَوَّضْتُ أَمْرِي إِلَيْكَ، وَوَجَّهْتُ وَجْهِي إِلَيْكَ، وَأَلْجَأْتُ ظَهْرِي إِلَيْكَ، رَغْبَةً وَرَهْبَةً إِلَيْكَ، لَا مَلْجَأَ وَلَا مَنْجَا مِنْكَ إِلَّا إِلَيْكَ، آمَنْتُ بِكِتَابِكَ الَّذِي أَنْزَلْتَ، وَبِنَبِيِّكَ الَّذِي أَرْسَلْتَ",
+"src": [
+"رواه البخاري (٦٣١٣) ومسلم (٢٧١٠)",
+"al-Buchārī 6313, Muslim 2710"
+],
+"fadl": [
+"فإن متَّ من ليلتك متَّ على الفطرة، ويُجعل آخر ما يُقال",
+"Stirbst du in dieser Nacht, so stirbst du auf der Fitra. Es soll das Letzte sein, was man sagt.",
+"If you die that night, you die upon the fitrah. It should be the last thing said."
+],
+"tr": [
+"O Allah, ich habe mich Dir ergeben, Dir meine Angelegenheit anvertraut, mein Gesicht Dir zugewandt und meinen Rücken bei Dir angelehnt – aus Sehnsucht nach Dir und Ehrfurcht vor Dir. Es gibt keine Zuflucht und keine Rettung vor Dir außer bei Dir. Ich glaube an Dein Buch, das Du herabgesandt hast, und an Deinen Propheten, den Du gesandt hast.",
+"O Allah, I submit myself to You, entrust my affair to You, turn my face to You and rely upon You, out of hope and fear of You. There is no refuge and no escape from You except to You. I believe in Your Book which You revealed and in Your Prophet whom You sent."
+],
+"id": 43
+},
+{
+"cat": "sleep",
+"count": 1,
+"grade": "sahih",
+"ar": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا، وَكَفَانَا، وَآوَانَا، فَكَمْ مِمَّنْ لَا كَافِيَ لَهُ وَلَا مُؤْوِيَ",
+"src": [
+"رواه مسلم (٢٧١٥)",
+"Muslim 2715"
+],
+"tr": [
+"Alles Lob gebührt Allah, der uns gespeist und getränkt hat, uns genügt und uns Obdach gegeben hat; wie viele gibt es, die niemanden haben, der ihnen genügt oder Obdach gibt.",
+"All praise is for Allah who fed us and gave us drink, sufficed us and sheltered us; how many have no one to suffice them or shelter them."
+],
+"id": 44
+},
+{
+"cat": "sleep",
+"count": 1,
+"grade": "sahih",
+"ar": "اللَّهُمَّ خَلَقْتَ نَفْسِي وَأَنْتَ تَوَفَّاهَا، لَكَ مَمَاتُهَا وَمَحْيَاهَا، إِنْ أَحْيَيْتَهَا فَاحْفَظْهَا، وَإِنْ أَمَتَّهَا فَاغْفِرْ لَهَا، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ",
+"src": [
+"رواه مسلم (٢٧١٢)",
+"Muslim 2712"
+],
+"tr": [
+"O Allah, Du hast meine Seele erschaffen und Du nimmst sie zu Dir; Dir gehören ihr Tod und ihr Leben. Wenn Du sie am Leben lässt, so beschütze sie, und wenn Du sie sterben lässt, so vergib ihr. O Allah, ich bitte Dich um Wohlergehen.",
+"O Allah, You created my soul and You take it; its death and its life belong to You. If You keep it alive, protect it, and if You cause it to die, forgive it. O Allah, I ask You for well-being."
+],
+"id": 45
+},
+{
+"cat": "waking",
+"count": 1,
+"grade": "sahih",
+"ar": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا، وَإِلَيْهِ النُّشُورُ",
+"src": [
+"رواه البخاري (٦٣١٢) ومسلم (٢٧١١)",
+"al-Buchārī 6312, Muslim 2711"
+],
+"tr": [
+"Alles Lob gebührt Allah, der uns wieder belebt hat, nachdem Er uns sterben ließ, und zu Ihm ist die Auferstehung.",
+"All praise is for Allah who gave us life after He caused us to die, and to Him is the resurrection."
+],
+"id": 46
+},
+{
+"cat": "waking",
+"count": 1,
+"grade": "hasan",
+"ar": "الْحَمْدُ لِلَّهِ الَّذِي عَافَانِي فِي جَسَدِي، وَرَدَّ عَلَيَّ رُوحِي، وَأَذِنَ لِي بِذِكْرِهِ",
+"src": [
+"رواه الترمذي (٣٤٠١)، وحسّنه الألباني",
+"at-Tirmidhī 3401 – ḥasan"
+],
+"tr": [
+"Alles Lob gebührt Allah, der mir Gesundheit in meinem Körper geschenkt, mir meine Seele zurückgegeben und mir erlaubt hat, Seiner zu gedenken.",
+"All praise is for Allah who gave me health in my body, returned my soul to me and allowed me to remember Him."
+],
+"id": 47
+},
+{
+"cat": "waking",
+"count": 1,
+"grade": "sahih",
+"ar": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ، اللَّهُمَّ اغْفِرْ لِي",
+"src": [
+"لمن استيقظ من الليل – رواه البخاري (١١٥٤)",
+"Beim nächtlichen Aufwachen – al-Buchārī 1154"
+],
+"fadl": [
+"من قالها ثم دعا استُجيب له، فإن توضأ وصلى قُبلت صلاته",
+"Wer dies sagt und dann bittet, dem wird erhört; und wenn er die Waschung vollzieht und betet, wird sein Gebet angenommen.",
+"Whoever says this and then supplicates is answered; and if he performs ablution and prays, his prayer is accepted."
+],
+"tr": [
+"Es gibt keinen Gott außer Allah allein, ohne Teilhaber … Gepriesen sei Allah, alles Lob gebührt Allah, es gibt keinen Gott außer Allah, Allah ist der Größte, und es gibt keine Macht und Kraft außer bei Allah. O Allah, vergib mir.",
+"There is no god but Allah alone, without partner … Glory be to Allah, praise be to Allah, there is no god but Allah, Allah is the Greatest, and there is no might nor power except with Allah. O Allah, forgive me."
+],
+"id": 48
+},
+{
+"cat": "waking",
+"quran": "3:190-200",
+"count": 1,
+"grade": "sahih",
+"src": [
+"رواه البخاري (٤٥٦٩) – كان النبي ﷺ يقرؤها إذا استيقظ من الليل",
+"al-Buchārī 4569"
+],
+"tr": [
+"Die letzten Verse der Sure Āl ʿImrān (3:190–200)",
+"The last verses of Al Imran (3:190–200)"
+],
+"id": 49
+},
+{
+"cat": "mosque",
+"count": 1,
+"grade": "sahih",
+"ar": "اللَّهُمَّ اجْعَلْ فِي قَلْبِي نُورًا، وَفِي لِسَانِي نُورًا، وَفِي سَمْعِي نُورًا، وَفِي بَصَرِي نُورًا، وَمِنْ فَوْقِي نُورًا، وَمِنْ تَحْتِي نُورًا، وَعَنْ يَمِينِي نُورًا، وَعَنْ شِمَالِي نُورًا، وَمِنْ أَمَامِي نُورًا، وَمِنْ خَلْفِي نُورًا، وَاجْعَلْ فِي نَفْسِي نُورًا، وَأَعْظِمْ لِي نُورًا",
+"src": [
+"عند الخروج إلى المسجد – رواه البخاري (٦٣١٦) ومسلم (٧٦٣)",
+"Auf dem Weg zur Moschee – al-Buchārī 6316, Muslim 763"
+],
+"tr": [
+"O Allah, lege Licht in mein Herz, Licht auf meine Zunge, Licht in mein Gehör und Licht in mein Augenlicht; Licht über mich, unter mich, zu meiner Rechten und zu meiner Linken, vor mich und hinter mich; lege Licht in meine Seele und vergrößere mir das Licht.",
+"O Allah, place light in my heart, light on my tongue, light in my hearing and light in my sight; light above me, below me, to my right and to my left, in front of me and behind me; place light in my soul and make the light great for me."
+],
+"id": 50
+},
+{
+"cat": "mosque",
+"count": 1,
+"grade": "sahih",
+"ar": "أَعُوذُ بِاللَّهِ الْعَظِيمِ، وَبِوَجْهِهِ الْكَرِيمِ، وَسُلْطَانِهِ الْقَدِيمِ، مِنَ الشَّيْطَانِ الرَّجِيمِ",
+"src": [
+"عند دخول المسجد – رواه أبو داود (٤٦٦)، وصححه الألباني",
+"Beim Betreten der Moschee – Abū Dāwūd 466 – ṣaḥīḥ"
+],
+"fadl": [
+"إذا قالها قال الشيطان: حُفظ مني سائر اليوم",
+"Sagt er dies, spricht der Satan: Er ist für den Rest des Tages vor mir geschützt.",
+"When he says it, Satan says: He is protected from me for the rest of the day."
+],
+"tr": [
+"Ich suche Zuflucht bei Allah, dem Gewaltigen, bei Seinem edlen Angesicht und Seiner ewigen Macht vor dem verfluchten Satan.",
+"I seek refuge in Allah the Almighty, in His noble Face and His eternal authority, from the accursed Satan."
+],
+"id": 51
+},
+{
+"cat": "mosque",
+"count": 1,
+"grade": "sahih",
+"ar": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+"src": [
+"عند دخول المسجد – رواه مسلم (٧١٣)",
+"Beim Betreten der Moschee – Muslim 713"
+],
+"tr": [
+"O Allah, öffne mir die Tore Deiner Barmherzigkeit.",
+"O Allah, open for me the gates of Your mercy."
+],
+"id": 52
+},
+{
+"cat": "mosque",
+"count": 1,
+"grade": "sahih",
+"ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ",
+"src": [
+"عند الخروج من المسجد – رواه مسلم (٧١٣)",
+"Beim Verlassen der Moschee – Muslim 713"
+],
+"tr": [
+"O Allah, ich bitte Dich um Deine Huld.",
+"O Allah, I ask You of Your bounty."
+],
+"id": 53
+},
+{
+"cat": "mosque",
+"count": 1,
+"grade": "sahih",
+"ar": "يقول مثل ما يقول المؤذّن، إلا عند «حيّ على الصلاة» و«حيّ على الفلاح» فيقول: لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+"src": [
+"عند سماع الأذان – رواه البخاري (٦١١) ومسلم (٣٨٥)",
+"Beim Hören des Adhan – al-Buchārī 611, Muslim 385"
+],
+"fadl": [
+"من قال ذلك من قلبه دخل الجنة",
+"Wer dies von Herzen sagt, tritt ins Paradies ein.",
+"Whoever says this from his heart will enter Paradise."
+],
+"tr": [
+"Man wiederholt die Worte des Muezzins, außer bei „Ḥayya ʿala ṣ-ṣalāh“ und „Ḥayya ʿala l-falāḥ“: dort sagt man „Es gibt keine Macht und Kraft außer bei Allah“.",
+"Repeat what the muezzin says, except at “Hayya ‘ala s-salah” and “Hayya ‘ala l-falah”, where you say “There is no might nor power except with Allah”."
+],
+"id": 54
+},
+{
+"cat": "mosque",
+"count": 1,
+"grade": "sahih",
+"ar": "وَأَنَا أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، وَأَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ، رَضِيتُ بِاللَّهِ رَبًّا، وَبِمُحَمَّدٍ رَسُولًا، وَبِالْإِسْلَامِ دِينًا",
+"src": [
+"بعد تشهّد المؤذّن – رواه مسلم (٣٨٦)",
+"Nach dem Glaubensbekenntnis des Muezzins – Muslim 386"
+],
+"fadl": [
+"غُفر له ذنبه",
+"Ihm werden seine Sünden vergeben.",
+"His sins will be forgiven."
+],
+"tr": [
+"Und ich bezeuge, dass es keinen Gott gibt außer Allah allein, ohne Teilhaber, und dass Muhammad Sein Diener und Gesandter ist. Ich bin zufrieden mit Allah als Herrn, mit Muhammad als Gesandtem und mit dem Islam als Religion.",
+"And I bear witness that there is no god but Allah alone, without partner, and that Muhammad is His servant and Messenger. I am pleased with Allah as Lord, with Muhammad as Messenger and with Islam as religion."
+],
+"id": 55
+},
+{
+"cat": "mosque",
+"count": 1,
+"grade": "sahih",
+"ar": "اللَّهُمَّ رَبَّ هَذِهِ الدَّعْوَةِ التَّامَّةِ، وَالصَّلَاةِ الْقَائِمَةِ، آتِ مُحَمَّدًا الْوَسِيلَةَ وَالْفَضِيلَةَ، وَابْعَثْهُ مَقَامًا مَحْمُودًا الَّذِي وَعَدْتَهُ",
+"src": [
+"بعد الأذان – رواه البخاري (٦١٤)",
+"Nach dem Adhan – al-Buchārī 614"
+],
+"fadl": [
+"حلّت له شفاعتي يوم القيامة",
+"Ihm wird am Tag der Auferstehung meine Fürsprache zuteil.",
+"My intercession will be due to him on the Day of Resurrection."
+],
+"tr": [
+"O Allah, Herr dieses vollkommenen Rufes und des Gebets, das nun verrichtet wird: Gewähre Muhammad die Wasīla und den Vorzug, und lass ihn die gepriesene Stufe erreichen, die Du ihm versprochen hast.",
+"O Allah, Lord of this perfect call and of the prayer about to be established, grant Muhammad al-Wasilah and excellence, and raise him to the praised station You have promised him."
+],
+"id": 56
+},
+{
+"cat": "quranic",
+"quran": "2:201",
+"count": 1,
+"grade": "quran",
+"fadl": [
+"كان أكثر دعاء النبي ﷺ – البخاري (٦٣٨٩)",
+"Es war das häufigste Bittgebet des Propheten ﷺ – al-Buchārī 6389",
+"It was the most frequent supplication of the Prophet ﷺ – al-Bukhari 6389"
+],
+"src": [
+"سورة البقرة – الآية 201",
+"Sure al-Baqara 2:201"
+],
+"tr": [
+"Unser Herr, gib uns im Diesseits Gutes und im Jenseits Gutes, und bewahre uns vor der Strafe des Feuers.",
+"Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire."
+],
+"id": 57
+},
+{
+"cat": "quranic",
+"quran": "2:285-286",
+"count": 1,
+"grade": "quran",
+"fadl": [
+"من قرأهما في ليلة كفتاه – البخاري (٥٠٠٩) ومسلم (٨٠٧)",
+"Wer sie in einer Nacht liest, dem genügen sie – al-Buchārī 5009, Muslim 807",
+"Whoever recites them at night, they will suffice him – al-Bukhari 5009, Muslim 807"
+],
+"src": [
+"سورة البقرة – الآية 285-286",
+"Sure al-Baqara 2:285-286"
+],
+"tr": [
+"Die letzten beiden Verse der Sure al-Baqara: „… Unser Herr, belange uns nicht, wenn wir vergessen oder Fehler begehen … vergib uns, verzeih uns und erbarme Dich unser.“",
+"The last two verses of al-Baqarah: “… Our Lord, do not take us to task if we forget or err … pardon us, forgive us and have mercy on us.”"
+],
+"id": 58
+},
+{
+"cat": "quranic",
+"quran": "3:8-9",
+"count": 1,
+"grade": "quran",
+"src": [
+"سورة آل عمران – الآية 8-9",
+"Sure Āl ʿImrān 3:8-9"
+],
+"tr": [
+"Unser Herr, lass unsere Herzen nicht abschweifen, nachdem Du uns rechtgeleitet hast, und schenke uns Barmherzigkeit von Dir …",
+"Our Lord, do not let our hearts deviate after You have guided us, and grant us mercy from Yourself …"
+],
+"id": 59
+},
+{
+"cat": "quranic",
+"quran": "7:23",
+"count": 1,
+"grade": "quran",
+"src": [
+"سورة الأعراف – الآية 23",
+"Sure al-Aʿrāf 7:23"
+],
+"tr": [
+"Unser Herr, wir haben uns selbst Unrecht getan. Wenn Du uns nicht vergibst und Dich unser erbarmst, werden wir gewiss zu den Verlierern gehören.",
+"Our Lord, we have wronged ourselves; if You do not forgive us and have mercy on us, we will surely be among the losers."
+],
+"id": 60
+},
+{
+"cat": "quranic",
+"quran": "14:40-41",
+"count": 1,
+"grade": "quran",
+"src": [
+"سورة إبراهيم – الآية 40-41",
+"Sure Ibrāhīm 14:40-41"
+],
+"tr": [
+"Mein Herr, mache mich und meine Nachkommen zu solchen, die das Gebet verrichten … Unser Herr, vergib mir, meinen Eltern und den Gläubigen am Tag der Abrechnung.",
+"My Lord, make me and my descendants establishers of prayer … Our Lord, forgive me, my parents and the believers on the Day of Reckoning."
+],
+"id": 61
+},
+{
+"cat": "quranic",
+"quran": "17:24",
+"count": 1,
+"grade": "quran",
+"src": [
+"سورة الإسراء – الآية 24",
+"Sure al-Isrāʾ 17:24"
+],
+"tr": [
+"… und sag: Mein Herr, erbarme Dich ihrer (der Eltern), wie sie mich aufgezogen haben, als ich klein war.",
+"… and say: My Lord, have mercy on them (my parents) as they raised me when I was small."
+],
+"id": 62
+},
+{
+"cat": "quranic",
+"quran": "20:25-28",
+"count": 1,
+"grade": "quran",
+"src": [
+"سورة طه – الآية 25-28",
+"Sure Ṭā-Hā 20:25-28"
+],
+"tr": [
+"Mein Herr, weite mir meine Brust, erleichtere mir meine Angelegenheit und löse den Knoten meiner Zunge, damit sie meine Worte verstehen.",
+"My Lord, expand my chest for me, ease my task for me and untie the knot from my tongue, so they may understand my speech."
+],
+"id": 63
+},
+{
+"cat": "quranic",
+"quran": "21:87",
+"count": 1,
+"grade": "quran",
+"fadl": [
+"دعوة ذي النون، لم يدعُ بها مسلم في شيء قط إلا استجاب الله له – الترمذي (٣٥٠٥)، صححه الألباني",
+"Das Bittgebet des Dhun-Nūn: Kein Muslim bittet damit um etwas, ohne dass Allah ihn erhört – at-Tirmidhī 3505, ṣaḥīḥ",
+"The supplication of Dhun-Nun: no Muslim ever calls with it for anything but Allah answers him – at-Tirmidhi 3505, sahih"
+],
+"src": [
+"سورة الأنبياء – الآية 87",
+"Sure al-Anbiyāʾ 21:87"
+],
+"tr": [
+"… Es gibt keinen Gott außer Dir. Gepriesen seist Du! Gewiss, ich gehörte zu den Ungerechten.",
+"… There is no god but You; glory be to You! Indeed, I have been of the wrongdoers."
+],
+"id": 64
+},
+{
+"cat": "quranic",
+"quran": "23:118",
+"count": 1,
+"grade": "quran",
+"src": [
+"سورة المؤمنون – الآية 118",
+"Sure al-Muʾminūn 23:118"
+],
+"tr": [
+"Und sag: Mein Herr, vergib und erbarme Dich, denn Du bist der Beste der Barmherzigen.",
+"And say: My Lord, forgive and have mercy, for You are the best of the merciful."
+],
+"id": 65
+},
+{
+"cat": "quranic",
+"quran": "25:74",
+"count": 1,
+"grade": "quran",
+"src": [
+"سورة الفرقان – الآية 74",
+"Sure al-Furqān 25:74"
+],
+"tr": [
+"Unser Herr, schenke uns an unseren Gattinnen und Nachkommen Augentrost, und mache uns zu einem Vorbild für die Gottesfürchtigen.",
+"Our Lord, grant us from our spouses and offspring comfort to our eyes, and make us an example for the righteous."
+],
+"id": 66
+},
+{
+"cat": "quranic",
+"quran": "59:10",
+"count": 1,
+"grade": "quran",
+"src": [
+"سورة الحشر – الآية 10",
+"Sure al-Ḥaschr 59:10"
+],
+"tr": [
+"Unser Herr, vergib uns und unseren Brüdern, die uns im Glauben vorausgegangen sind, und lege in unsere Herzen keinen Groll gegen die Gläubigen …",
+"Our Lord, forgive us and our brothers who preceded us in faith, and put no resentment in our hearts toward those who believe …"
+],
+"id": 67
+},
+{
+"cat": "quranic",
+"quran": "71:28",
+"count": 1,
+"grade": "quran",
+"src": [
+"سورة نوح – الآية 28",
+"Sure Nūḥ 71:28"
+],
+"tr": [
+"Mein Herr, vergib mir, meinen Eltern, dem, der gläubig mein Haus betritt, und den gläubigen Männern und Frauen …",
+"My Lord, forgive me, my parents, whoever enters my house as a believer, and the believing men and women …"
+],
+"id": 68
+},
+{
+"cat": "mathur",
+"count": 1,
+"grade": "sahih",
+"ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى، وَالتُّقَى، وَالْعَفَافَ، وَالْغِنَى",
+"src": [
+"رواه مسلم (٢٧٢١)",
+"Muslim 2721"
+],
+"tr": [
+"O Allah, ich bitte Dich um Rechtleitung, Gottesfurcht, Keuschheit und Genügsamkeit.",
+"O Allah, I ask You for guidance, piety, chastity and self-sufficiency."
+],
+"id": 69
+},
+{
+"cat": "mathur",
+"count": 1,
+"grade": "sahih",
+"ar": "يَا مُقَلِّبَ الْقُلُوبِ، ثَبِّتْ قَلْبِي عَلَى دِينِكَ",
+"src": [
+"رواه الترمذي (٢١٤٠)، وصححه الألباني",
+"at-Tirmidhī 2140 – ṣaḥīḥ"
+],
+"tr": [
+"O Du, der die Herzen wendet, festige mein Herz in Deiner Religion.",
+"O Turner of hearts, keep my heart firm upon Your religion."
+],
+"id": 70
+},
+{
+"cat": "mathur",
+"count": 1,
+"grade": "sahih",
+"ar": "اللَّهُمَّ أَصْلِحْ لِي دِينِيَ الَّذِي هُوَ عِصْمَةُ أَمْرِي، وَأَصْلِحْ لِي دُنْيَايَ الَّتِي فِيهَا مَعَاشِي، وَأَصْلِحْ لِي آخِرَتِي الَّتِي فِيهَا مَعَادِي، وَاجْعَلِ الْحَيَاةَ زِيَادَةً لِي فِي كُلِّ خَيْرٍ، وَاجْعَلِ الْمَوْتَ رَاحَةً لِي مِنْ كُلِّ شَرٍّ",
+"src": [
+"رواه مسلم (٢٧٢٠)",
+"Muslim 2720"
+],
+"tr": [
+"O Allah, bringe meine Religion in Ordnung, die der Schutz meiner Angelegenheit ist; bringe mein Diesseits in Ordnung, in dem mein Lebensunterhalt liegt; bringe mein Jenseits in Ordnung, zu dem ich zurückkehre; mache das Leben für mich zu einer Mehrung an allem Guten und den Tod zu einer Erlösung von allem Übel.",
+"O Allah, set right my religion, which is the safeguard of my affairs; set right my worldly life, in which is my livelihood; set right my Hereafter, to which is my return; make life an increase for me in every good, and make death a relief for me from every evil."
+],
+"id": 71
+},
+{
+"cat": "mathur",
+"count": 1,
+"grade": "sahih",
+"ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْبُخْلِ وَالْجُبْنِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ",
+"src": [
+"رواه البخاري (٦٣٦٩)",
+"al-Buchārī 6369"
+],
+"tr": [
+"O Allah, ich suche Zuflucht bei Dir vor Sorge und Kummer, vor Unfähigkeit und Trägheit, vor Geiz und Feigheit, vor der Last der Schulden und der Übermacht der Menschen.",
+"O Allah, I seek refuge in You from worry and grief, from incapacity and laziness, from miserliness and cowardice, from the burden of debt and from being overpowered by men."
+],
+"id": 72
+},
+{
+"cat": "mathur",
+"count": 1,
+"grade": "sahih",
+"ar": "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا، وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ، وَارْحَمْنِي، إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ",
+"src": [
+"رواه البخاري (٨٣٤) ومسلم (٢٧٠٥)",
+"al-Buchārī 834, Muslim 2705"
+],
+"tr": [
+"O Allah, ich habe mir selbst viel Unrecht getan, und niemand vergibt die Sünden außer Dir. So vergib mir mit einer Vergebung von Dir und erbarme Dich meiner. Du bist der Allvergebende, der Barmherzige.",
+"O Allah, I have wronged myself greatly, and none forgives sins but You. So forgive me with forgiveness from You and have mercy on me. You are the Forgiving, the Merciful."
+],
+"id": 73
+},
+{
+"cat": "mathur",
+"count": 1,
+"grade": "sahih",
+"ar": "اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
+"src": [
+"رواه الترمذي (٣٥١٣)، وصححه الألباني – خاصة في ليلة القدر",
+"at-Tirmidhī 3513 – ṣaḥīḥ (besonders in der Nacht der Bestimmung)"
+],
+"tr": [
+"O Allah, Du bist voller Verzeihung und liebst das Verzeihen, so verzeih mir.",
+"O Allah, You are Pardoning and love to pardon, so pardon me."
+],
+"id": 74
+},
+{
+"cat": "mathur",
+"count": 1,
+"grade": "sahih",
+"ar": "لَا إِلَهَ إِلَّا اللَّهُ الْعَظِيمُ الْحَلِيمُ، لَا إِلَهَ إِلَّا اللَّهُ رَبُّ الْعَرْشِ الْعَظِيمِ، لَا إِلَهَ إِلَّا اللَّهُ رَبُّ السَّمَاوَاتِ وَرَبُّ الْأَرْضِ وَرَبُّ الْعَرْشِ الْكَرِيمِ",
+"src": [
+"دعاء الكرب – رواه البخاري (٦٣٤٦) ومسلم (٢٧٣٠)",
+"Bittgebet in Not – al-Buchārī 6346, Muslim 2730"
+],
+"tr": [
+"Es gibt keinen Gott außer Allah, dem Gewaltigen, dem Nachsichtigen. Es gibt keinen Gott außer Allah, dem Herrn des gewaltigen Throns. Es gibt keinen Gott außer Allah, dem Herrn der Himmel, dem Herrn der Erde und dem Herrn des edlen Throns.",
+"There is no god but Allah, the Mighty, the Forbearing. There is no god but Allah, Lord of the mighty Throne. There is no god but Allah, Lord of the heavens, Lord of the earth and Lord of the noble Throne."
+],
+"id": 75
+},
+{
+"cat": "mathur",
+"count": 1,
+"grade": "hasan",
+"ar": "اللَّهُمَّ رَحْمَتَكَ أَرْجُو، فَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ، وَأَصْلِحْ لِي شَأْنِي كُلَّهُ، لَا إِلَهَ إِلَّا أَنْتَ",
+"src": [
+"دعاء المكروب – رواه أبو داود (٥٠٩٠)، وحسّنه الألباني",
+"Bittgebet des Bedrängten – Abū Dāwūd 5090 – ḥasan"
+],
+"tr": [
+"O Allah, auf Deine Barmherzigkeit hoffe ich. Überlass mich nicht einen Augenblick mir selbst und bringe alle meine Angelegenheiten in Ordnung. Es gibt keinen Gott außer Dir.",
+"O Allah, it is Your mercy that I hope for. Do not leave me to myself for the blink of an eye, and set right all my affairs. There is no god but You."
+],
+"id": 76
+},
+{
+"cat": "mathur",
+"count": 1,
+"grade": "sahih",
+"ar": "رَبِّ اغْفِرْ لِي وَتُبْ عَلَيَّ، إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ",
+"src": [
+"كان النبي ﷺ يعدّها في المجلس الواحد مئة مرة – رواه أبو داود (١٥١٦)، وصححه الألباني",
+"Der Prophet ﷺ sagte es hundertmal in einer Sitzung – Abū Dāwūd 1516 – ṣaḥīḥ"
+],
+"tr": [
+"Mein Herr, vergib mir und nimm meine Reue an. Du bist der Reue-Annehmende, der Barmherzige.",
+"My Lord, forgive me and accept my repentance. You are the Accepter of repentance, the Merciful."
+],
+"id": 77
+},
+{
+"cat": "mathur",
+"count": 1,
+"grade": "sahih",
+"ar": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ، أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ",
+"src": [
+"كفارة المجلس – رواه الترمذي (٣٤٣٣)، وصححه الألباني",
+"Sühne der Sitzung – at-Tirmidhī 3433 – ṣaḥīḥ"
+],
+"fadl": [
+"غُفر له ما كان في مجلسه ذلك",
+"Ihm wird vergeben, was in dieser Sitzung geschah.",
+"Whatever happened in that gathering is forgiven for him."
+],
+"tr": [
+"Gepriesen seist Du, o Allah, und Dir gebührt das Lob. Ich bezeuge, dass es keinen Gott gibt außer Dir. Ich bitte Dich um Vergebung und wende mich Dir reumütig zu.",
+"Glory be to You, O Allah, and praise. I bear witness that there is no god but You. I seek Your forgiveness and repent to You."
+],
+"id": 78
+},
+{
+"cat": "mathur",
+"count": 1,
+"grade": "sahih",
+"ar": "اللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ، وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ، وَأَسْأَلُكَ مِنْ فَضْلِكَ الْعَظِيمِ، فَإِنَّكَ تَقْدِرُ وَلَا أَقْدِرُ، وَتَعْلَمُ وَلَا أَعْلَمُ، وَأَنْتَ عَلَّامُ الْغُيُوبِ، اللَّهُمَّ إِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الْأَمْرَ (ويسمّي حاجته) خَيْرٌ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي فَاقْدُرْهُ لِي وَيَسِّرْهُ لِي، ثُمَّ بَارِكْ لِي فِيهِ، وَإِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الْأَمْرَ شَرٌّ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي فَاصْرِفْهُ عَنِّي وَاصْرِفْنِي عَنْهُ، وَاقْدُرْ لِيَ الْخَيْرَ حَيْثُ كَانَ، ثُمَّ أَرْضِنِي بِهِ",
+"src": [
+"دعاء الاستخارة بعد ركعتين من غير الفريضة – رواه البخاري (١١٦٢)",
+"Istichāra nach zwei freiwilligen Rakʿas – al-Buchārī 1162"
+],
+"tr": [
+"O Allah, ich bitte Dich durch Dein Wissen um das Gute und durch Deine Macht um Kraft, und ich bitte Dich um Deine gewaltige Huld … Wenn Du weißt, dass diese Angelegenheit (man nennt sie) gut für mich ist in meiner Religion, meinem Leben und dem Ausgang meiner Sache, so bestimme sie mir, erleichtere sie mir und segne sie mir; und wenn sie schlecht für mich ist, so wende sie von mir ab und mich von ihr, bestimme mir das Gute, wo immer es ist, und lass mich damit zufrieden sein.",
+"O Allah, I seek Your guidance through Your knowledge and Your power through Your might, and I ask You of Your great bounty … If You know this matter (name it) is good for me in my religion, my livelihood and the outcome of my affairs, then decree it for me, make it easy for me and bless it for me; and if it is bad for me, turn it away from me and me from it, decree for me the good wherever it is, and make me content with it."
+],
+"id": 79
+},
+{
+"cat": "travel",
+"count": 1,
+"grade": "sahih",
+"ar": "بِسْمِ اللَّهِ، تَوَكَّلْتُ عَلَى اللَّهِ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+"src": [
+"عند الخروج من البيت – رواه أبو داود (٥٠٩٥) والترمذي (٣٤٢٦)، وصححه الألباني",
+"Beim Verlassen des Hauses – Abū Dāwūd 5095, at-Tirmidhī 3426 – ṣaḥīḥ"
+],
+"fadl": [
+"يُقال له: هُديتَ وكُفيتَ ووُقيتَ",
+"Ihm wird gesagt: Du bist rechtgeleitet, dir ist genügt, und du bist beschützt.",
+"It is said to him: You are guided, sufficed and protected."
+],
+"tr": [
+"Im Namen Allahs, ich vertraue auf Allah, und es gibt keine Macht und Kraft außer bei Allah.",
+"In the name of Allah, I rely on Allah, and there is no might nor power except with Allah."
+],
+"id": 80
+},
+{
+"cat": "travel",
+"count": 1,
+"grade": "sahih",
+"ar": "اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ، وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ، اللَّهُمَّ إِنَّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى، وَمِنَ الْعَمَلِ مَا تَرْضَى، اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا وَاطْوِ عَنَّا بُعْدَهُ، اللَّهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ، وَالْخَلِيفَةُ فِي الْأَهْلِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ وَعْثَاءِ السَّفَرِ، وَكَآبَةِ الْمَنْظَرِ، وَسُوءِ الْمُنْقَلَبِ فِي الْمَالِ وَالْأَهْلِ",
+"src": [
+"دعاء السفر عند الركوب – رواه مسلم (١٣٤٢)",
+"Reisebittgebet beim Aufsteigen – Muslim 1342"
+],
+"tr": [
+"Allah ist der Größte (3×). Gepriesen sei Der, Der uns dies dienstbar gemacht hat, wozu wir nicht imstande gewesen wären, und zu unserem Herrn kehren wir zurück. O Allah, wir bitten Dich auf dieser Reise um Güte und Gottesfurcht und um Taten, die Dir gefallen. O Allah, erleichtere uns diese Reise und verkürze uns ihre Ferne. O Allah, Du bist der Begleiter auf der Reise und der Stellvertreter bei der Familie. O Allah, ich suche Zuflucht bei Dir vor den Mühen der Reise, vor traurigem Anblick und vor schlimmer Rückkehr bei Besitz und Familie.",
+"Allah is the Greatest (3×). Glory be to Him who has subjected this to us, and we could not have done it ourselves, and to our Lord we shall return. O Allah, we ask You on this journey for righteousness and piety, and deeds that please You. O Allah, make this journey easy for us and shorten its distance. O Allah, You are the Companion on the journey and the Guardian of the family. O Allah, I seek refuge in You from the hardships of travel, from a distressing sight and from an evil return in wealth and family."
+],
+"id": 81
+},
+{
+"cat": "travel",
+"count": 1,
+"grade": "sahih",
+"ar": "آيِبُونَ، تَائِبُونَ، عَابِدُونَ، لِرَبِّنَا حَامِدُونَ",
+"src": [
+"عند الرجوع من السفر يزيدها على دعاء السفر – رواه مسلم (١٣٤٢)",
+"Bei der Rückkehr zusätzlich zum Reisebittgebet – Muslim 1342"
+],
+"tr": [
+"Wir kehren zurück, bereuend, (Allah) dienend und unseren Herrn lobend.",
+"We return, repenting, worshipping and praising our Lord."
+],
+"id": 82
+},
+{
+"cat": "travel",
+"count": 1,
+"grade": "sahih",
+"ar": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+"src": [
+"عند نزول مكان – رواه مسلم (٢٧٠٨)",
+"Beim Ankommen an einem Ort – Muslim 2708"
+],
+"fadl": [
+"لم يضرّه شيء حتى يرتحل من منزله ذلك",
+"Nichts wird ihm schaden, bis er diesen Ort verlässt.",
+"Nothing will harm him until he leaves that place."
+],
+"tr": [
+"Ich suche Zuflucht bei den vollkommenen Worten Allahs vor dem Übel dessen, was Er erschaffen hat.",
+"I seek refuge in the perfect words of Allah from the evil of what He has created."
+],
+"id": 83
+},
+{
+"cat": "travel",
+"count": 1,
+"grade": "sahih",
+"ar": "أَسْتَوْدِعُ اللَّهَ دِينَكَ، وَأَمَانَتَكَ، وَخَوَاتِيمَ عَمَلِكَ",
+"src": [
+"المقيم يودّع المسافر – رواه أبو داود (٢٦٠٠) والترمذي (٣٤٤٣)، وصححه الألباني",
+"Verabschiedung des Reisenden – Abū Dāwūd 2600, at-Tirmidhī 3443 – ṣaḥīḥ"
+],
+"tr": [
+"Ich vertraue Allah deine Religion, dein anvertrautes Gut und den Abschluss deiner Taten an.",
+"I entrust to Allah your religion, your trust and the conclusion of your deeds."
+],
+"id": 84
+},
+{
+"cat": "travel",
+"count": 1,
+"grade": "sahih",
+"ar": "أَسْتَوْدِعُكُمُ اللَّهَ الَّذِي لَا تَضِيعُ وَدَائِعُهُ",
+"src": [
+"المسافر يودّع أهله – رواه ابن ماجه (٢٨٢٥)، وصححه الألباني",
+"Der Reisende verabschiedet seine Familie – Ibn Mādscha 2825 – ṣaḥīḥ"
+],
+"tr": [
+"Ich vertraue euch Allah an, bei Dem nichts Anvertrautes verloren geht.",
+"I entrust you to Allah, whose trusts are never lost."
+],
+"id": 85
+},
+{
+"cat": "travel",
+"count": 1,
+"grade": "sahih",
+"ar": "اللَّهُ أَكْبَرُ (عند الصعود) — سُبْحَانَ اللَّهِ (عند النزول)",
+"src": [
+"رواه البخاري (٢٩٩٣): كنا إذا صعدنا كبّرنا، وإذا نزلنا سبّحنا",
+"al-Buchārī 2993"
+],
+"tr": [
+"Beim Hinaufgehen „Allāhu akbar“, beim Hinabgehen „Subḥān Allāh“.",
+"When ascending say “Allahu akbar”, when descending say “Subhan Allah”."
+],
+"id": 86
+},
+{
+"cat": "ruqyah",
+"quran": "1:1-7",
+"count": 1,
+"grade": "sahih",
+"src": [
+"الرقية بالفاتحة – رواه البخاري (٥٧٣٦) ومسلم (٢٢٠١)",
+"Ruqya mit al-Fātiḥa – al-Buchārī 5736, Muslim 2201"
+],
+"tr": [
+"Sure al-Fātiḥa",
+"Surah al-Fatihah"
+],
+"id": 87
+},
+{
+"cat": "ruqyah",
+"quran": "2:255",
+"pre": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+"count": 1,
+"grade": "sahih",
+"src": [
+"آية الكرسي – رواه البخاري (٢٣١١)",
+"Āyat al-Kursī – al-Buchārī 2311"
+],
+"tr": [
+"Āyat al-Kursī (2:255)",
+"Ayat al-Kursi (2:255)"
+],
+"id": 88
+},
+{
+"cat": "ruqyah",
+"quran": "2:285-286",
+"count": 1,
+"grade": "sahih",
+"src": [
+"رواه البخاري (٥٠٠٩) ومسلم (٨٠٧)",
+"al-Buchārī 5009, Muslim 807"
+],
+"tr": [
+"Die letzten beiden Verse der Sure al-Baqara",
+"The last two verses of al-Baqarah"
+],
+"id": 89
+},
+{
+"cat": "ruqyah",
+"quran": "112:1-4",
+"count": 3,
+"grade": "sahih",
+"src": [
+"كان النبي ﷺ يقرأ المعوّذات وينفث – رواه البخاري (٥٠١٦) ومسلم (٢١٩٢)",
+"Der Prophet ﷺ las die Schutzsuren und hauchte – al-Buchārī 5016, Muslim 2192"
+],
+"tr": [
+"Sure al-Ichlāṣ",
+"Surah al-Ikhlas"
+],
+"id": 90
+},
+{
+"cat": "ruqyah",
+"quran": "113:1-5",
+"count": 3,
+"grade": "sahih",
+"src": [
+"كان النبي ﷺ يقرأ المعوّذات وينفث – رواه البخاري (٥٠١٦) ومسلم (٢١٩٢)",
+"Der Prophet ﷺ las die Schutzsuren und hauchte – al-Buchārī 5016, Muslim 2192"
+],
+"tr": [
+"Sure al-Falaq",
+"Surah al-Falaq"
+],
+"id": 91
+},
+{
+"cat": "ruqyah",
+"quran": "114:1-6",
+"count": 3,
+"grade": "sahih",
+"src": [
+"كان النبي ﷺ يقرأ المعوّذات وينفث – رواه البخاري (٥٠١٦) ومسلم (٢١٩٢)",
+"Der Prophet ﷺ las die Schutzsuren und hauchte – al-Buchārī 5016, Muslim 2192"
+],
+"tr": [
+"Sure an-Nās",
+"Surah an-Nas"
+],
+"id": 92
+},
+{
+"cat": "ruqyah",
+"count": 1,
+"grade": "sahih",
+"ar": "أَذْهِبِ الْبَأْسَ رَبَّ النَّاسِ، اشْفِ وَأَنْتَ الشَّافِي، لَا شِفَاءَ إِلَّا شِفَاؤُكَ، شِفَاءً لَا يُغَادِرُ سَقَمًا",
+"src": [
+"رواه البخاري (٥٧٤٣) ومسلم (٢١٩١)",
+"al-Buchārī 5743, Muslim 2191"
+],
+"tr": [
+"Nimm das Leiden fort, o Herr der Menschen, und heile, denn Du bist der Heilende. Es gibt keine Heilung außer Deiner Heilung – eine Heilung, die keine Krankheit zurücklässt.",
+"Remove the harm, O Lord of mankind, and heal, for You are the Healer. There is no cure except Your cure – a cure that leaves no illness behind."
+],
+"id": 93
+},
+{
+"cat": "ruqyah",
+"count": 1,
+"grade": "sahih",
+"ar": "بِسْمِ اللَّهِ أَرْقِيكَ، مِنْ كُلِّ شَيْءٍ يُؤْذِيكَ، مِنْ شَرِّ كُلِّ نَفْسٍ أَوْ عَيْنِ حَاسِدٍ، اللَّهُ يَشْفِيكَ، بِسْمِ اللَّهِ أَرْقِيكَ",
+"src": [
+"رقية جبريل للنبي ﷺ – رواه مسلم (٢١٨٦)",
+"Ruqya des Dschibrīl für den Propheten ﷺ – Muslim 2186"
+],
+"tr": [
+"Im Namen Allahs mache ich dir Ruqya, gegen alles, was dir schadet, gegen das Übel jeder Seele oder jedes neidischen Auges. Allah heile dich. Im Namen Allahs mache ich dir Ruqya.",
+"In the name of Allah I perform ruqyah for you, from everything that harms you, from the evil of every soul or envious eye. May Allah heal you. In the name of Allah I perform ruqyah for you."
+],
+"id": 94
+},
+{
+"cat": "ruqyah",
+"count": 7,
+"grade": "sahih",
+"pre": "يضع يده على موضع الألم ويقول: بِسْمِ اللَّهِ (ثلاثاً)، ثم سبع مرات:",
+"ar": "أَعُوذُ بِاللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ",
+"src": [
+"رواه مسلم (٢٢٠٢)",
+"Muslim 2202"
+],
+"tr": [
+"(Hand auf die schmerzende Stelle, 3× „Bismillāh“, dann 7×:) Ich suche Zuflucht bei Allah und Seiner Macht vor dem Übel dessen, was ich empfinde und befürchte.",
+"(Hand on the place of pain, say “Bismillah” 3×, then 7×:) I seek refuge in Allah and His power from the evil of what I feel and fear."
+],
+"id": 95
+},
+{
+"cat": "ruqyah",
+"count": 7,
+"grade": "sahih",
+"ar": "أَسْأَلُ اللَّهَ الْعَظِيمَ، رَبَّ الْعَرْشِ الْعَظِيمِ، أَنْ يَشْفِيَكَ",
+"src": [
+"عند زيارة المريض – رواه أبو داود (٣١٠٦) والترمذي (٢٠٨٣)، وصححه الألباني",
+"Beim Krankenbesuch – Abū Dāwūd 3106, at-Tirmidhī 2083 – ṣaḥīḥ"
+],
+"fadl": [
+"عافاه الله من ذلك المرض ما لم يحضر أجله",
+"Allah heilt ihn von dieser Krankheit, sofern seine Frist nicht gekommen ist.",
+"Allah will cure him of that illness unless his appointed time has come."
+],
+"tr": [
+"Ich bitte Allah, den Gewaltigen, den Herrn des gewaltigen Throns, dich zu heilen.",
+"I ask Allah the Mighty, Lord of the mighty Throne, to cure you."
+],
+"id": 96
+},
+{
+"cat": "ruqyah",
+"count": 1,
+"grade": "sahih",
+"ar": "أُعِيذُكُمَا بِكَلِمَاتِ اللَّهِ التَّامَّةِ، مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ، وَمِنْ كُلِّ عَيْنٍ لَامَّةٍ",
+"src": [
+"كان النبي ﷺ يعوّذ بها الحسن والحسين – رواه البخاري (٣٣٧١)؛ وللواحد: أُعِيذُكَ",
+"Damit suchte der Prophet ﷺ Schutz für al-Ḥasan und al-Ḥusain – al-Buchārī 3371"
+],
+"tr": [
+"Ich stelle euch beide unter den Schutz der vollkommenen Worte Allahs vor jedem Satan, jedem giftigen Tier und jedem schädlichen Blick. (Für ein Kind: „uʿīdhuka“)",
+"I seek protection for you both in the perfect words of Allah from every devil, every poisonous creature and every harmful eye. (For one child: “u‘idhuka”)"
+],
+"id": 97
+}
+],
+"excluded": [
+"اللهم إني أصبحت أشهدك وأشهد حملة عرشك… (أربعاً) – أبو داود ٥٠٦٩، ضعّفه الألباني",
+"اللهم ما أصبح بي من نعمة… – أبو داود ٥٠٧٣، ضعّفه الألباني وحسّنه غيره",
+"حسبي الله لا إله إلا هو… (سبعاً) – أبو داود ٥٠٨١، مختلف فيه",
+"رضيت بالله رباً وبالإسلام ديناً… (ثلاثاً) – أبو داود ٥٠٧٢، ضعّفه الألباني",
+"اللهم صلِّ وسلم على نبينا محمد (عشراً) – الطبراني، مختلف فيه"
+]
+}

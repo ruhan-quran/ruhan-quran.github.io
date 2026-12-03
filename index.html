@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="0">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>روحًا · Ruhan</title>
+<meta name="description" content="روحًا – رفيقك اليومي مع القرآن: مصحف المدينة، التلاوة، الحفظ، أوقات الصلاة والأذكار. Ruhan – Quran, prayer times, adhkar and hifz.">
+<meta name="theme-color" content="#F7EFDF">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="روحًا">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="amiri-bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="app.css">
+<script>
+  // المظهر قبل ما تنرسم الصفحة (بدون وميض)
+  try { var s = JSON.parse(localStorage.getItem('ruhan.v1') || '{}'); var th = [0, 2, 3].indexOf(s.theme) >= 0 ? s.theme : 0;
+    document.documentElement.dataset.theme = th;
+    var l = s.lang || (navigator.language || 'en').slice(0, 2); if (l !== 'ar') document.documentElement.dir = 'ltr'; } catch (e) {}
+</script>
+</head>
+<body>
+<div id="splash"><img src="icon-192.png" alt="" width="96" height="96"><p>روحًا</p></div>
+<div id="shell">
+  <div id="band" aria-hidden="true"></div>
+  <aside id="side">
+    <div id="brand"><img src="icon-192.png" alt="" width="64" height="64"><b>روحًا</b><small id="tagline"></small></div>
+    <nav id="nav"></nav>
+    <div id="side-foot"><span class="sf-orn" aria-hidden="true">۞</span><p class="sf-ayah">أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ</p><small>الرعد ٢٨</small></div>
+  </aside>
+  <main id="main" class="screen"></main>
+</div>
+<noscript><p style="padding:2rem;text-align:center">JavaScript is required.</p></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
