@@ -145,7 +145,8 @@ export function surahHeaderSvg(surah, ayahs, w, rowH, dark) {
   o += `<path d="${cartPath(cx, cy, innerW, 57 * k)}" fill="${c.cr}"/>`;
   o += medallion(cx + medOff, cy, medR, k, c) + medallion(cx - medOff, cy, medR, k, c);
   // اسم السورة بخط sura_names: «NNN surah»
-  const label = `${String(surah).padStart(3, '0')} surah`;
+  // الرموز مباشرة (بدون ligature): اسم السورة U+E0NN و«سورة» U+E000 — Safari ما بيطبّق الـ ligature جوّا SVG
+  const label = String.fromCharCode(parseInt('E' + String(surah).padStart(3, '0'), 16)) + ' \uE000';
   let size = 62 * k, sx = 1;
   const mw = Math.max(1, measure(label, `${size}px SuraNames`));
   const target = innerW * 0.80, ratio = target / mw;

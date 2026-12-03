@@ -1,5 +1,5 @@
 // روحًا — Service Worker: يشتغل بدون نت بعد أول فتحة
-const VERSION = 'ruhan-web-1.1.0';
+const VERSION = 'ruhan-web-1.1.1';
 const SHELL = [
   './', 'index.html', 'privacy.html', 'manifest.webmanifest', 'app.css',
   'app.js', 'core.js', 'i18n.js', 'data.js', 'ornament.js', 'prayer.js', 'audio.js',

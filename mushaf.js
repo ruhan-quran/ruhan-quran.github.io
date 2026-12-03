@@ -32,6 +32,8 @@ async function basmalaGlyphs() {
 export async function renderPage(box, p) {
   const pages = await loadMushaf();
   const lines = pages[p - 1];
+  // خط أسماء السور لازم يكون جاهز قبل القياس والرسم (Safari)
+  try { await document.fonts.load('40px SuraNames', '\uE000\uE001'); } catch {}
   let fontOk = true;
   try { await loadPageFont(p); } catch { fontOk = false; }
   let bsmOk = false;

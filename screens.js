@@ -208,7 +208,7 @@ export function renderSettings(el) {
       <p class="small muted kbd-hint">${esc(t('kbd_hint'))}</p>
       <div class="links"><a href="privacy.html">${esc(t('privacy_policy'))}</a> • <a href="mailto:ruhan16@outlook.de">${icon('mail', 14)} ruhan16@outlook.de</a> •
       <a href="https://play.google.com/store/apps/details?id=com.akrad.ruhan" target="_blank" rel="noopener">Android</a></div>
-      <p class="small muted center">${esc(t('developer'))} • v1.1</p></div>
+      <p class="small muted center">${esc(t('developer'))} • v1.1.1</p></div>
   </div>`;
 }
 export function reciterSheet() {
